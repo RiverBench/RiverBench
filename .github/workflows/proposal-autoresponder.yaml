@@ -12,7 +12,7 @@ jobs:
     if: contains(github.event.issue.labels.*.name, 'new dataset') || contains(github.event.issue.labels.*.name, 'new task')
 
     steps:
-      - uses: octokit/request-action@v2.x
+      - uses: octokit/request-action@v3.0.0
         id: get_latest_release
         with:
           route: POST /repos/{owner}/{repo}/issues/{issue_number}/comments
