@@ -18,7 +18,7 @@ jobs:
     permissions: write-all
     steps:
       - name: "Checkout repository (with submodules)"
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: riverbench
           submodules: true
@@ -32,7 +32,7 @@ jobs:
           cp meta_out/dump* release
 
       - name: Fetch the schema repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: 'RiverBench/schema'
           path: schema
@@ -61,7 +61,7 @@ jobs:
     runs-on: "ubuntu-latest"
     steps:
       - name: "Trigger repository_dispatch"
-        uses: peter-evans/repository-dispatch@v3
+        uses: peter-evans/repository-dispatch@v4
         with:
           token: ${{ secrets.PAT_DOC_REPO_HOOKS }}
           repository: RiverBench/riverbench.github.io
