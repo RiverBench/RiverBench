@@ -97,7 +97,7 @@ body:
       label: Technical features
       description: Select the technical features that apply to the dataset.
       options:
-        - label: Uses RDF-star
+        - label: Uses RDF 1.2 triple terms
         - label: Uses generalized triples
         - label: Uses generalized datasets
 
